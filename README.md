@@ -8,7 +8,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" alt="Tech stack: TypeScript, JavaScript, React, Next.js, React Native, Expo, Redux, Tailwind, Node.js, Bun, GraphQL, Apollo, MongoDB, PostgreSQL, Supabase, Redis, AWS, DigitalOcean, Docker, Nginx, Cloudflare, Firebase, Jest, Claude Code" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats: 700 commits, 36 pull requests, 0 issues, 3 stars, 36 repos" width="50%"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Languages by share of code" width="50%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats: 704 commits, 36 pull requests, 0 issues, 3 stars, 37 repos" width="50%"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Languages by share of code" width="50%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contribution graph for the last year with my longest streak lit up" width="100%"></picture>
 
