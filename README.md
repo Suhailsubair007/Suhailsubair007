@@ -1,36 +1,32 @@
-# Suhail Subair
+<h1><picture><source media="(prefers-color-scheme: dark)" srcset="assets/name/dark.svg"><img src="assets/name/light.svg" width="290" alt="SUHAIL SUBAIR"></picture></h1>
 
-**Full Stack Developer** · Kochi, Kerala, India
+### Lead Full Stack Developer
 
-I build products end to end: the web app, the mobile app and the backend behind them. Right now I work on [Deelo](https://deelo.in), a marketplace for local services and delivery in Kerala. I work across its React Native apps, Next.js website, admin portals, GraphQL backend and the AWS setup it all runs on.
+<img src="assets/intro/work.svg" width="16" height="16" align="absmiddle" alt="">&nbsp; Deelo &nbsp;&nbsp;&nbsp; <img src="assets/intro/location.svg" width="16" height="16" align="absmiddle" alt="">&nbsp; Kochi, Kerala, India &nbsp;&nbsp;&nbsp; <img src="assets/intro/open.svg" width="16" height="16" align="absmiddle" alt="">&nbsp; Open to full stack and mobile roles
 
-Open to full stack and mobile roles.
+I build products end to end: the web app, the mobile app and the backend behind them. At [Deelo](https://deelo.in), a marketplace for local services and delivery in Kerala, I lead work across the React Native apps, Next.js website, admin portals, GraphQL backend and AWS infrastructure. I also mentor two developers and plan the architecture with the CTO.
 
-[Portfolio](https://www.suhailsubair.online) · [Resume](https://www.suhailsubair.online/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/suhail-subair/) · [Email](mailto:suhailsubair04@gmail.com)
+<a href="https://www.suhailsubair.online"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/portfolio-dark.svg"><img src="assets/intro/portfolio-light.svg" width="131" alt="Portfolio"></picture></a><a href="https://www.suhailsubair.online/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/resume-dark.svg"><img src="assets/intro/resume-light.svg" width="127" alt="Resume"></picture></a><a href="https://www.linkedin.com/in/suhail-subair/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/linkedin-dark.svg"><img src="assets/intro/linkedin-light.svg" width="131" alt="LinkedIn"></picture></a><a href="mailto:suhailsubair04@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/email-dark.svg"><img src="assets/intro/email-light.svg" width="113" alt="Email"></picture></a>
 
 ## Experience
 
-### Deelo
-
-Full Stack Developer · Oct 2025 – Present
+<picture><source media="(max-width: 480px)" srcset="assets/experience/deelo-phone.svg"><source media="(max-width: 1011px)" srcset="assets/experience/deelo-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/experience/deelo-laptop.svg"><img src="assets/experience/deelo-desktop.svg" width="52" align="left" alt="Deelo logo"></picture><b>Lead Full Stack Developer</b><br><a href="https://deelo.in">Deelo Business Services</a> · Full-time<br>Oct 2025 – Present · Kottayam, Kerala
 
 - Built the customer Android app solo in three months and released it on [Google Play](https://play.google.com/store/apps/details?id=com.deelo.app).
-- Migrated the live Node.js backend to TypeScript, GraphQL and MongoDB with zero data loss, backed by 1,000+ automated tests.
+- Migrated the live Node.js backend to TypeScript, GraphQL and MongoDB with zero data loss.
 - Designed the dispatch system that matches each booking to the nearest available runner.
 - Rebuilt pricing and payments, covering commission, taxes, payouts, Razorpay and Cashfree.
 - Mentor two junior developers and plan architecture with the CTO.
 
-[Read the Deelo case study](https://www.suhailsubair.online/work/deelo)
+[Read the Deelo case study](https://www.suhailsubair.online/work/deelo)<br clear="left">
 
-### Orgface, at Ecloto Designs
+<picture><source media="(max-width: 480px)" srcset="assets/experience/orgface-phone.svg"><source media="(max-width: 1011px)" srcset="assets/experience/orgface-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/experience/orgface-laptop.svg"><img src="assets/experience/orgface-desktop.svg" width="52" align="left" alt="Orgface logo"></picture><b>Full Stack Developer</b><br><a href="https://orgface.com">Orgface</a>, at Ecloto Designs · Full-time<br>Apr 2025 – Dec 2025 · Kochi, Kerala
 
-Full Stack Developer · Apr 2025 – Dec 2025
-
-- Built the backend of a professional networking app from scratch: 10+ modules in Bun, TypeScript and MongoDB.
-- Added real-time direct and group chat over WebSockets, with push notifications on web, Android and iOS.
+- Built the backend of a professional networking app from scratch, with 10+ modules in Bun.
+- Added real-time direct and group chat, with push notifications on web, Android and iOS.
 - Ran the production servers on DigitalOcean, Nginx and Cloudflare.
 
-[Read the Orgface case study](https://www.suhailsubair.online/work/ecloto)
+[Read the Orgface case study](https://www.suhailsubair.online/work/ecloto)<br clear="left">
 
 ## Skills
 
@@ -45,6 +41,8 @@ Full Stack Developer · Apr 2025 – Dec 2025
 
 ## Education
 
-**B.Tech in Information Technology**, Cochin University of Science and Technology (CUSAT) · 2020 – 2024 · First Class with Distinction
+<picture><source media="(max-width: 1011px)" srcset="assets/education/cusat-small.svg"><img src="assets/education/cusat.svg" width="80" align="left" alt="CUSAT logo"></picture><b>B.Tech in Information Technology</b><br><a href="https://cusat.ac.in">Cochin University of Science and Technology (CUSAT)</a><br>2020 – 2024 · Kochi, Kerala<br>First Class with Distinction<br clear="left">
 
-**Certifications:** Claude Code in Action and Claude Code 101 (Anthropic), Introduction to Front-End Development (Meta), Introduction to Machine Learning (Kaggle)
+### Certifications
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/education/anthropic-dark.svg"><img src="assets/education/anthropic-light.svg" width="281" alt="Anthropic, 2026: Claude Code in Action, Claude Code 101"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/education/meta-dark.svg"><img src="assets/education/meta-light.svg" width="281" alt="Meta, 2024: Introduction to Front-End Development"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/education/kaggle-dark.svg"><img src="assets/education/kaggle-light.svg" width="281" alt="Kaggle, 2023: Introduction to Machine Learning"></picture>
